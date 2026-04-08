@@ -1,0 +1,41 @@
+{
+  "name": "mcp-ukrainian-calendar",
+  "version": "1.0.0",
+  "description": "MCP server for Ukrainian pagan calendar — holidays, deities, folk wisdom, and birth charms",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "mcp-ukrainian-calendar": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc && cp -r src/data dist/",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "ukrainian",
+    "calendar",
+    "pagan",
+    "slavic",
+    "holidays",
+    "mythology"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
