@@ -158,4 +158,10 @@ MIT — use freely, attribute kindly.
 
 ◆ · ✦ · ◆ · ✦ · ◆ · ✦ · ◆ · ✦ · ◆
 
+👾 Created by [Daria Chuprina](https://www.threads.com/@sonya_orehovaya) · just because she can!
+
+[Threads](https://www.threads.com/@sonya_orehovaya) · [LinkedIn](https://www.linkedin.com/in/dchuprina/) · [Lazysoft](https://lazysoft.pl) · info@lazysoft.pl
+
+© 2026 Lazysoft · Wrocław, Polska
+
 </div>
